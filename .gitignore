@@ -1,0 +1,8 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+node_modules
+dist
+coverage
+oracle/target
+*.log
+.DS_Store
+*.tgz
